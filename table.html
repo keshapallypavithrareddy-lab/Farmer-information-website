@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Farmers Data</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">🏠 Home</a>
+</nav>
+
+<h2>🌾 Crop Table</h2>
+
+<input type="text" id="search" placeholder="Search..." onkeyup="searchTable()">
+
+<table id="table">
+<tr>
+<th>Crop</th>
+<th>Season</th>
+<th>Water</th>
+<th>Soil</th>
+<th>Action</th>
+</tr>
+
+<tr><td>Rice</td><td>Kharif</td><td>High</td><td>Clay</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Wheat</td><td>Rabi</td><td>Medium</td><td>Loamy</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Maize</td><td>Kharif</td><td>Moderate</td><td>Well-drained</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Sugarcane</td><td>Annual</td><td>High</td><td>Loamy</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Cotton</td><td>Kharif</td><td>Medium</td><td>Black</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Barley</td><td>Rabi</td><td>Low</td><td>Loamy</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Millets</td><td>Kharif</td><td>Low</td><td>Sandy</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Pulses</td><td>Rabi</td><td>Low</td><td>Loamy</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Groundnut</td><td>Kharif</td><td>Moderate</td><td>Sandy</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Mustard</td><td>Rabi</td><td>Low</td><td>Alluvial</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Tea</td><td>Annual</td><td>High</td><td>Acidic</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Coffee</td><td>Annual</td><td>Moderate</td><td>Loamy</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Jute</td><td>Kharif</td><td>High</td><td>Alluvial</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Potato</td><td>Rabi</td><td>Moderate</td><td>Sandy</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+<tr><td>Tomato</td><td>All Season</td><td>Moderate</td><td>Loamy</td>
+<td><button onclick="editRow(this)">Edit</button> <button onclick="deleteRow(this)">Delete</button></td></tr>
+
+</table>
+
+<button onclick="goHome()">🏠 Home</button>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic Meta Tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Farmers Needs website for crop info, tools, weather and support">
+
+  <title>Farmers Needs</title>
+
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="body">
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+  <a href="index.html">🏠 Home</a>
+  <a href="contact.html">📞 Contact</a>
+  <a href="table.html">📊 Table</a>
+  <a href="gallery.html">🖼️ Gallery</a>
+  <a href="tools.html">🔧 Tools</a>
+</nav>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <h1>🌾 Farmers Needs</h1>
+  <button onclick="toggleTheme()">🌙 Toggle Dark Mode</button>
+</header>
+
+<!-- ================= LOGIN SECTION ================= -->
+<div id="loginSection">
+  <h2>🔐 Login</h2>
+
+  <input type="text" id="username" placeholder="Enter Username" required><br>
+  <input type="password" id="password" placeholder="Enter Password" required><br>
+
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div id="mainContent" style="display:none;">
+  <h2>Welcome Farmer 🌾</h2>
+
+  <p>
+    This platform helps farmers with:
+    <br>🌱 Crop Information
+    <br>🌦️ Weather Updates
+    <br>🚜 Farming Tools
+    <br>📊 Data Management
+  </p>
+
+  <button onclick="logout()">Logout</button>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>© 2026 Farmers Needs | All Rights Reserved</p>
+</footer>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

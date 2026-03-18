@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Farmer Tools</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">🏠 Home</a>
+</nav>
+
+<h2>🌾 Farmer Tools</h2>
+
+<!-- ========================= -->
+<!-- FERTILIZER CALCULATOR -->
+<!-- ========================= -->
+<h3>Fertilizer Calculator</h3>
+<input type="number" id="land" placeholder="Land Area">
+<select id="cropType">
+<option value="50">Rice</option>
+<option value="40">Wheat</option>
+<option value="45">Maize</option>
+<option value="60">Sugarcane</option>
+</select>
+<button onclick="calculateFertilizer()">Calculate</button>
+<p id="result"></p>
+
+<!-- ========================= -->
+<!-- WEATHER -->
+<!-- ========================= -->
+<h3>Weather</h3>
+<input type="text" id="city" placeholder="City">
+<button onclick="getWeather()">Check</button>
+<p id="weather"></p>
+
+<!-- ========================= -->
+<!-- TOOLS INFO -->
+<!-- ========================= -->
+<h2>🛠️ Harvesting Tools Information</h2>
+
+<div class="tools-container">
+
+<div class="tool-card">
+<h3>🚜 Tractor</h3>
+<p>Used for ploughing, transporting goods, and pulling farm equipment.</p>
+</div>
+
+<div class="tool-card">
+<h3>🌾 Harvester</h3>
+<p>Used to cut and collect crops efficiently. Saves time and labor.</p>
+</div>
+
+<div class="tool-card">
+<h3>🔪 Sickle</h3>
+<p>A manual tool used for cutting crops like wheat and rice during harvesting.</p>
+</div>
+
+<div class="tool-card">
+<h3>⚙️ Thresher</h3>
+<p>Separates grains from harvested crops quickly and efficiently.</p>
+</div>
+
+<div class="tool-card">
+<h3>🌽 Combine Harvester</h3>
+<p>Performs cutting, threshing, and cleaning crops in one machine.</p>
+</div>
+
+<div class="tool-card">
+<h3>🚚 Trailer</h3>
+<p>Attached to tractors for transporting harvested crops.</p>
+</div>
+
+<div class="tool-card">
+<h3>🌿 Sprayer</h3>
+<p>Used to spray pesticides and fertilizers evenly on crops.</p>
+</div>
+
+<div class="tool-card">
+<h3>🧺 Winnowing Basket</h3>
+<p>Traditional tool used to separate grain from chaff using wind.</p>
+</div>
+
+</div>
+
+<button onclick="goHome()">🏠 Home</button>
+
+</body>
+</html>
